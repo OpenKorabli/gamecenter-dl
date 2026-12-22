@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamecenter-dl"
+version = "0.1.0"
+description = "Query game catalogs and download patch archives from WGC, LGC and CN360"
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [{name = "OpenKorabli"}]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Repository = "https://github.com/OpenKorabli/gamecenter-dl"
+Issues = "https://github.com/OpenKorabli/gamecenter-dl/issues"
+Changelog = "https://github.com/OpenKorabli/gamecenter-dl/blob/main/CHANGELOG.md"
+
+[project.scripts]
+gamecenter-dl = "gamecenter_dl.__main__:main"
+
+[tool.setuptools]
+packages = ["gamecenter_dl"]
